@@ -278,6 +278,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/NirajDN/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/NirajDN/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/NirajDN/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/NirajDN/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Function
 |  |
 | ------- |
@@ -711,6 +712,7 @@
 | [3643-flip-square-submatrix-vertically](https://github.com/NirajDN/Leetcode/tree/master/3643-flip-square-submatrix-vertically) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/NirajDN/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/NirajDN/Leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/NirajDN/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
