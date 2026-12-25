@@ -152,6 +152,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/NirajDN/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/NirajDN/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/NirajDN/Leetcode/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/NirajDN/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/NirajDN/Leetcode/tree/master/0733-flood-fill) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/NirajDN/Leetcode/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1254-number-of-closed-islands](https://github.com/NirajDN/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -187,6 +188,7 @@
 | [0112-path-sum](https://github.com/NirajDN/Leetcode/tree/master/0112-path-sum) |
 | [0301-remove-invalid-parentheses](https://github.com/NirajDN/Leetcode/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/NirajDN/Leetcode/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/NirajDN/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/NirajDN/Leetcode/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/NirajDN/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/NirajDN/Leetcode/tree/master/1254-number-of-closed-islands) |
@@ -582,6 +584,7 @@
 | [0486-predict-the-winner](https://github.com/NirajDN/Leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/NirajDN/Leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/NirajDN/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/NirajDN/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/NirajDN/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/NirajDN/Leetcode/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/NirajDN/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -993,6 +996,7 @@
 | [0231-power-of-two](https://github.com/NirajDN/Leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/NirajDN/Leetcode/tree/master/0342-power-of-four) |
 | [0401-binary-watch](https://github.com/NirajDN/Leetcode/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/NirajDN/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/NirajDN/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/NirajDN/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/NirajDN/Leetcode/tree/master/0868-binary-gap) |
